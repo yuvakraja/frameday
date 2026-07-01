@@ -13,6 +13,15 @@ account) plus the live event app.
 > guests scan a QR code and upload photos … include a shared gallery where all
 > uploaded photos can be viewed."_
 
+## Demo
+
+[![Watch the Frameday walkthrough](demo/frameday-poster.jpg)](demo/frameday-walkthrough.mp4)
+
+▶️ **[Watch the full walkthrough](demo/frameday-walkthrough.mp4)** (~1 min) — sign
+up, create an event, scan-to-upload as a guest, browse the live gallery with
+name/tag filtering and lightbox, download-all as a zip, and organizer photo
+moderation.
+
 ## Features
 
 - **Organizer accounts** — email/password auth (scrypt-hashed, httpOnly session
